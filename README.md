@@ -10,7 +10,7 @@ Continuous Build: __http://build.fhir.org/ig/openhie/fhir-ig-empty/branches/main
 Canonical / permanent URL: 
 <br> </br>
 
-http://build.fhir.org/ig/seblewongelm/ETHBase
+CI build: http://build.fhir.org/ig/seblewongelm/ETHBase
 
 ### Issues
 Issues and change requests are managed here:  
